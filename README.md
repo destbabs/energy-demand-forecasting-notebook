@@ -44,12 +44,4 @@ pip install -r requirements.txt
 
 The notebook expects the dataset file `PJME_hourly.csv` to be available.
 
-It currently uses `kagglehub` to load the data from the Kaggle dataset `robikscube/hourly-energy-consumption`.
 
-If you want to run locally, place `PJME_hourly.csv` in the repository root and update the data-loading cell accordingly.
-
-## Notes
-
-- The notebook is the main artifact in this repository.
-- `kagglehub` may require a configured Kaggle API token or credentials.
-- Do not include raw dataset files in the GitHub repository unless they are permitted for public sharing.
